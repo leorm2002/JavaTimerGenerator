@@ -1,0 +1,24 @@
+phases:
+  - name: MapReduce
+    phases:
+      - name: JarUpload
+      - name: JobUpload
+      - name: Mapping
+        phases:
+          - name: Map
+            loop: true
+            phases:
+              - name: JarUpload
+              - name: JobUpload
+              - name: dataTransfer
+              - name: Compute
+      - name: Reducing
+        phases:
+          - name: ReducePhase
+            loop: true
+            phases: 
+              - name: JarUpload
+              - name: JobUpload
+              - name: dataTransfer
+              - name: Compute
+  - name: ResultDownload

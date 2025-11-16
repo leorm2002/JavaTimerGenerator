@@ -1,0 +1,51 @@
+# Java compiled class files
+*.class
+
+# Logs
+*.log
+hs_err_pid*.log
+
+# Package archives
+*.jar
+*.war
+*.ear
+
+# Build directories
+/target/
+/build/
+/out/
+/dist/
+
+# Gradle
+/.gradle/
+/gradle-app.setting
+# keep gradle wrapper jar tracked if you want; otherwise uncomment next line
+# /gradle/wrapper/gradle-wrapper.jar
+
+# Maven extras
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+buildNumber.properties
+
+# IDEs and editors
+/.idea/
+/*.iml
+/.classpath
+/.project
+/.settings/
+/nbproject/private/
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.bak
